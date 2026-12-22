@@ -669,7 +669,6 @@ class SakBrevMapper {
                 "HENT_INFO_MAN"
             ),
             "AFP_PRIVAT" to listOf(
-                "PE_AF_04_114",
                 "PE_AP_04_216",
                 "PE_GP_01_010",
                 "PE_IY_03_047",
